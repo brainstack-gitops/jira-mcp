@@ -5,14 +5,14 @@
   "type": "module",
   "private": true,
   "license": "MIT",
-  "author": "Samuel-Fonseca-AI",
+  "author": "brainstack-gitops",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Samuel-Fonseca-AI/jira-mcp.git"
+    "url": "https://github.com/brainstack-gitops/jira-mcp.git"
   },
-  "homepage": "https://github.com/Samuel-Fonseca-AI/jira-mcp#readme",
+  "homepage": "https://github.com/brainstack-gitops/jira-mcp#readme",
   "bugs": {
-    "url": "https://github.com/Samuel-Fonseca-AI/jira-mcp/issues"
+    "url": "https://github.com/brainstack-gitops/jira-mcp/issues"
   },
   "main": "src/index.js",
   "bin": {

@@ -1,6 +1,6 @@
 # jira-mcp — MCP server for Jira Cloud Epics, issues & sprints
 
-[![CI](https://github.com/Samuel-Fonseca-AI/jira-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Samuel-Fonseca-AI/jira-mcp/actions/workflows/ci.yml)
+[![CI](https://github.com/brainstack-gitops/jira-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/brainstack-gitops/jira-mcp/actions/workflows/ci.yml)
 
 Local [Model Context Protocol](https://modelcontextprotocol.io) server (stdio) for Jira Cloud via the REST API. It is tailored to a day-to-day Jira workflow: **Epics + hierarchy** (Epic -> Story/Task -> Subtask), sprints, JQL search, Markdown descriptions and safe previews.
 
