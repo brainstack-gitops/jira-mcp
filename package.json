@@ -1,0 +1,43 @@
+{
+  "name": "jira-mcp",
+  "version": "1.2.0",
+  "description": "Local MCP server for Jira Cloud: Epics, issue hierarchies, sprints, JQL and MCP Skills",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Samuel-Fonseca-AI",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Samuel-Fonseca-AI/jira-mcp.git"
+  },
+  "homepage": "https://github.com/Samuel-Fonseca-AI/jira-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/Samuel-Fonseca-AI/jira-mcp/issues"
+  },
+  "main": "src/index.js",
+  "bin": {
+    "jira-mcp": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "tools": "node src/index.js --tools",
+    "skills": "node src/index.js --skills",
+    "test": "node --test test/adf.test.mjs test/protocol.test.mjs test/tools.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "jira",
+    "atlassian",
+    "epics",
+    "sprints"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "yaml": "^2.9.1",
+    "zod": "^3.25.0"
+  }
+}
